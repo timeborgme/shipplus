@@ -1,0 +1,15 @@
+{
+  "name": "ShipPlus",
+  "tagline": "AI-powered pre-flight checks that stop bad code before it leaves your machine",
+  "problem": "AI labs without editor market share struggle to reach developers, while existing AI coding assistants miss critical bugs at the moment of commit when developers are most rushed",
+  "features": [
+    "Staged-diff AI analysis running locally before every commit",
+    "Instant breaking-change and security risk detection with severity scoring",
+    "One-click patch generation that fixes issues without leaving the git flow"
+  ],
+  "tech": "TypeScript VS Code Extension API with local LLM inference",
+  "files": [
+    "extension.ts",
+    "precommit-analyzer.ts"
+  ]
+}

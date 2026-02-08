@@ -1,0 +1,11 @@
+{
+  "name": "shipplus",
+  "version": "0.1.0",
+  "description": "AI-powered pre-flight checks that stop bad code before it leaves your machine",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {}
+}
